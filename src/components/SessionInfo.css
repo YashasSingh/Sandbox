@@ -1,0 +1,86 @@
+.session-info {
+  position: fixed;
+  bottom: 0;
+  right: 0;
+  background: rgba(45, 45, 48, 0.95);
+  border: 1px solid #3e3e42;
+  border-radius: 8px 0 0 0;
+  backdrop-filter: blur(10px);
+  max-width: 400px;
+  z-index: 1000;
+}
+
+.session-info-toggle {
+  padding: 0.75rem 1rem;
+  cursor: pointer;
+  color: #d4d4d4;
+  font-weight: 500;
+  transition: background 0.2s;
+}
+
+.session-info-toggle:hover {
+  background: rgba(62, 62, 66, 0.5);
+}
+
+.session-details {
+  padding: 1rem;
+  border-top: 1px solid #3e3e42;
+}
+
+.info-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+.info-item {
+  display: flex;
+  flex-direction: column;
+}
+
+.label {
+  font-size: 0.75rem;
+  color: #858585;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 0.25rem;
+}
+
+.value {
+  font-weight: 500;
+  color: #d4d4d4;
+}
+
+.activity-stats h4 {
+  margin: 0 0 0.75rem 0;
+  color: #00d4ff;
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.5rem;
+}
+
+.stat-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.5rem;
+  background: rgba(0, 0, 0, 0.2);
+  border-radius: 4px;
+}
+
+.stat-label {
+  font-size: 0.8rem;
+  color: #cccccc;
+}
+
+.stat-value {
+  font-weight: 600;
+  color: #00d4ff;
+}

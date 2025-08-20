@@ -1,0 +1,88 @@
+.template-selector {
+  margin-bottom: 2rem;
+}
+
+.template-selector h3 {
+  margin-bottom: 1.5rem;
+  color: white;
+  text-align: center;
+}
+
+.template-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.template-card {
+  background: rgba(255,255,255,0.1);
+  border: 2px solid transparent;
+  border-radius: 12px;
+  padding: 1.5rem;
+  cursor: pointer;
+  transition: all 0.3s;
+  backdrop-filter: blur(10px);
+}
+
+.template-card:hover {
+  border-color: rgba(255,255,255,0.3);
+  transform: translateY(-2px);
+}
+
+.template-card.selected {
+  border-color: #00d4ff;
+  background: rgba(0, 212, 255, 0.1);
+  box-shadow: 0 4px 20px rgba(0, 212, 255, 0.2);
+}
+
+.template-header {
+  display: flex;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.template-icon {
+  font-size: 1.5rem;
+  margin-right: 0.5rem;
+}
+
+.template-header h4 {
+  margin: 0;
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+.template-card p {
+  color: rgba(255,255,255,0.8);
+  margin-bottom: 1rem;
+  line-height: 1.4;
+}
+
+.template-meta {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.language-tag, .time-tag {
+  padding: 0.25rem 0.5rem;
+  border-radius: 12px;
+  font-size: 0.75rem;
+  font-weight: 500;
+}
+
+.language-tag {
+  background: rgba(46, 204, 113, 0.8);
+  color: white;
+}
+
+.time-tag {
+  background: rgba(155, 89, 182, 0.8);
+  color: white;
+}
+
+.loading {
+  text-align: center;
+  padding: 2rem;
+  color: rgba(255,255,255,0.7);
+}

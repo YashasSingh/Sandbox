@@ -1,0 +1,260 @@
+.live-monitor {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 16px;
+  padding: 2rem;
+  backdrop-filter: blur(10px);
+  height: calc(100vh - 200px);
+  overflow: auto;
+}
+
+.monitor-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+}
+
+.monitor-header h2 {
+  margin: 0;
+  font-size: 2rem;
+}
+
+.refresh-button {
+  background: #3498db;
+  color: white;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.refresh-button:hover {
+  background: #2980b9;
+}
+
+.monitor-grid {
+  display: grid;
+  grid-template-columns: 1fr 400px;
+  gap: 2rem;
+  height: 100%;
+}
+
+.sessions-panel {
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 12px;
+  padding: 1.5rem;
+  overflow: auto;
+}
+
+.sessions-panel h3 {
+  margin: 0 0 1.5rem 0;
+  font-size: 1.5rem;
+  text-align: center;
+}
+
+.session-card {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 8px;
+  padding: 1rem;
+  margin-bottom: 1rem;
+  cursor: pointer;
+  transition: all 0.3s;
+  border: 2px solid transparent;
+}
+
+.session-card:hover {
+  border-color: rgba(255, 255, 255, 0.3);
+}
+
+.session-card.active {
+  border-color: #00d4ff;
+  background: rgba(0, 212, 255, 0.1);
+}
+
+.session-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.5rem;
+}
+
+.session-header h4 {
+  margin: 0;
+  font-size: 1rem;
+}
+
+.session-status {
+  padding: 0.2rem 0.5rem;
+  border-radius: 12px;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.session-status.active {
+  background: #2ecc71;
+  color: white;
+}
+
+.session-status.inactive {
+  background: #95a5a6;
+  color: white;
+}
+
+.session-info {
+  font-size: 0.9rem;
+  opacity: 0.8;
+}
+
+.session-info p {
+  margin: 0.2rem 0;
+}
+
+.analysis-panel {
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 12px;
+  padding: 1.5rem;
+  overflow: auto;
+}
+
+.analysis-panel h3 {
+  margin: 0 0 1.5rem 0;
+  font-size: 1.5rem;
+  text-align: center;
+}
+
+.analysis-section {
+  margin-bottom: 2rem;
+}
+
+.analysis-section h4 {
+  margin: 0 0 1rem 0;
+  color: #00d4ff;
+  font-size: 1.2rem;
+}
+
+.metrics-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.metric-card {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 8px;
+  padding: 1rem;
+  text-align: center;
+}
+
+.metric-value {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+  color: #00d4ff;
+}
+
+.metric-label {
+  font-size: 0.9rem;
+  opacity: 0.8;
+}
+
+.progress-bar {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 10px;
+  height: 8px;
+  margin: 1rem 0;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  transition: width 0.3s;
+  border-radius: 10px;
+}
+
+.progress-fill.thinking {
+  background: linear-gradient(90deg, #27ae60, #2ecc71);
+}
+
+.progress-fill.typing {
+  background: linear-gradient(90deg, #3498db, #5dade2);
+}
+
+.progress-fill.copying {
+  background: linear-gradient(90deg, #e74c3c, #ec7063);
+}
+
+.activity-feed {
+  max-height: 300px;
+  overflow-y: auto;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 8px;
+  padding: 1rem;
+}
+
+.activity-item {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.5rem 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.activity-item:last-child {
+  border-bottom: none;
+}
+
+.activity-icon {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.activity-icon.typing {
+  background: #3498db;
+}
+
+.activity-icon.copying {
+  background: #e74c3c;
+}
+
+.activity-icon.thinking {
+  background: #27ae60;
+}
+
+.activity-text {
+  flex: 1;
+  font-size: 0.9rem;
+}
+
+.activity-time {
+  font-size: 0.8rem;
+  opacity: 0.6;
+}
+
+.code-preview {
+  background: #1e1e1e;
+  border-radius: 8px;
+  padding: 1rem;
+  font-family: 'Courier New', monospace;
+  font-size: 0.9rem;
+  max-height: 200px;
+  overflow: auto;
+  margin-top: 1rem;
+}
+
+.no-selection {
+  text-align: center;
+  opacity: 0.6;
+  font-style: italic;
+  padding: 2rem;
+}
+
+.empty-state {
+  text-align: center;
+  opacity: 0.6;
+  font-style: italic;
+  padding: 2rem;
+}
